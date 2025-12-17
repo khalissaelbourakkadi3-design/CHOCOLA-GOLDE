@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+
+<title>Chocola Golde – Chocolat de Luxe</title>
+
+<base href="https://www.chocolagolde.ma/">
+
+<meta name="description" content="Chocola Golde propose des chocolats premium au miel, noisettes et chocolat noir. Découvrez nos produits et nos prix.">
+<meta name="keywords" content="chocolat maroc, chocolat luxe, chocolat au miel, chocola golde">
+<meta name="author" content="Chocola Golde">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+    background:#f6f3ef;
+    color:#3b2a1a;
+}
+
+/* HEADER */
+header{
+    background:linear-gradient(90deg,#3b2a1a,#d4af37);
+    color:white;
+    padding:30px 15px;
+    text-align:center;
+}
+header h1{
+    margin:0;
+    font-size:38px;
+}
+header p{
+    margin-top:8px;
+    font-style:italic;
+}
+
+/* MENU */
+nav{
+    background:#3b2a1a;
+    text-align:center;
+    padding:12px;
+}
+nav a{
+    color:white;
+    margin:0 15px;
+    text-decoration:none;
+    font-weight:bold;
+}
+nav a:hover{
+    color:#d4af37;
+}
+
+/* SECTIONS */
+section{
+    padding:50px 20px;
+    max-width:1200px;
+    margin:auto;
+}
+section h2{
+    text-align:center;
+    color:#d4af37;
+    margin-bottom:30px;
+}
+
+/* PRODUITS */
+.products{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:25px;
+}
+.product{
+    background:white;
+    border-radius:15px;
+    box-shadow:0 8px 15px rgba(0,0,0,0.1);
+    text-align:center;
+    padding:20px;
+}
+.product img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+    border-radius:12px;
+}
+.price{
+    font-size:22px;
+    color:#d4af37;
+    font-weight:bold;
+    margin-top:10px;
+}
+
+/* FOOTER */
+footer{
+    background:#3b2a1a;
+    color:white;
+    text-align:center;
+    padding:15px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Chocola Golde</h1>
+    <p>Le goût de luxe</p>
+</header>
+
+<nav>
+    <a href="#accueil">Accueil</a>
+    <a href="#produits">Produits</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section id="accueil">
+    <h2>Bienvenue chez Chocola Golde</h2>
+    <p style="text-align:center;">
+        Chocolat artisanal premium, ingrédients naturels  
+        et un goût raffiné pour les amateurs du luxe.
+    </p>
+</section>
+
+<section id="produits">
+    <h2>Nos Produits</h2>
+
+    <div class="products">
+
+        <div class="product">
+            <img src="file:///C:/Users/hp/Desktop/IMG_1922.webp" alt="Chocolat au miel Chocola Golde">
+            <h3>Chocolat au Miel</h3>
+            <div class="price">35 DH</div>
+        </div>
+
+        <div class="product">
+            <img src="file:///C:/Users/hp/Desktop/Green_and_Black's_dark_chocolate_bar_2.jpg" alt="Chocolat noir premium">
+            <h3>Chocolat Noir Premium</h3>
+            <div class="price">40 DH</div>
+        </div>
+
+        <div class="product">
+            <img src="file:///C:/Users/hp/Desktop/recette-chocolat-noisettes-fleur-de-sel.jpg" alt="Chocolat aux noisettes">
+            <h3>Chocolat aux Noisettes</h3>
+            <div class="price">45 DH</div>
+        </div>
+
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact</h2>
+    <p style="text-align:center;">
+        🌐 www.chocolagolde.ma  
+    </p>
+</section>
+
+<footer>
+    <p>© 2025 Chocola Golde – Tous droits réservés</p>
+</footer>
+
+</body>
+</html>
